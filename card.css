@@ -1,0 +1,66 @@
+
+body {
+    background-color: lightblue;
+    font-family: Arial;
+}
+
+/* Main ID Card */
+.id-card {
+    width: 300px;
+    background-color: white;
+    border: 2px solid black;
+    margin: 50px auto;
+    padding: 15px;
+    text-align: center;
+}
+
+/* College Header */
+.college-header {
+    background-color: navy;
+    color: white;
+    padding: 10px;
+}
+
+.college-header h2 {
+    margin: 5px;
+}
+
+.college-header p {
+    font-size: 12px;
+}
+
+.college-header h3 {
+    color: yellow;
+}
+
+/* Student Photo */
+.student-photo img {
+    width: 100px;
+    height: 120px;
+    border: 2px solid black;
+}
+
+/* Student Details */
+.student-details {
+    text-align: left;
+    padding: 10px;
+}
+
+.detail-row {
+    margin: 10px 0;
+}
+
+.detail-row span {
+    font-weight: bold;
+    color: navy;
+}
+
+.detail-row p {
+    display: inline;
+}
+
+/* Footer */
+.card-footer {
+    background-color: lightgray;
+    padding: 10px;
+}
